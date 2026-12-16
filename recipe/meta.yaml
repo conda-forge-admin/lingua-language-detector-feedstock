@@ -31,7 +31,7 @@ requirements:
     - psutil >=7.0.0,<8.0.0
     - pycld2 >=0.42,<1.0
     - seaborn >=0.13.2,<0.14.0
-    - simplelemma ==0.9.1
+    - simplemma ==0.9.1
 
 test:
   imports:
